@@ -1,6 +1,6 @@
 ![alt text](https://github.com/staledonuts/Deaddonut-se/blob/main/DeadDonuts-Corp-banner.png "DeadDonuts Corp")
 
-# IntName v1.0
+# IntName v1.1
 
 IntName is a lightweight, integer-backed string handle system that provides extremely fast string comparisons through interning. It offers low-overhead lookups and memory-efficient reuse of strings in performance-sensitive C# code. The global table is thread-safe and optimized for rapid creation and lookup of interned names.
 
@@ -21,7 +21,6 @@ if (progress == ciProgress)
 	// Fast integer-based comparison
 }
 ```
-
 ## License
 See the `LICENSE` file in the repository for license terms.
 
